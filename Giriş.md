@@ -1,0 +1,9 @@
+# B-Eye Wiki Sayfasına Hoşgeldiniz...! 
+
+Bu bölümde projenin teorik ayrıntılarını, Beaglebone Black Debian işletim sisteminden başlayarak gerekli tüm kütüphanelerin kurulum adımlarına ulaşabilirsiniz. Ayrıca karşılaşmanız muhtemel hataların çözümlerini de bu sayfada bulabilirsiniz.
+
+# İçerik
+1. Teorik Detaylar.
+2. Beaglebone Black Debian işletim sistemi kurulumu.
+3. Proje için gerekli kütüphane bilgileri ve kurulumları.
+4. Karşılaşılan sorunlar ve çözümleri.
