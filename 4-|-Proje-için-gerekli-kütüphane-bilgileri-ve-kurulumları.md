@@ -99,7 +99,9 @@ Daha sonra ise kaynak dosyadan derlenerek kurulacağı için kendi github sayfas
 
 **`sudo python3 setup.py install --compiler-flags "-mfpu=neon"`**
 
-**NOT!!!:** Burada kütüphane yüklemeleri sırasında Swap Size ve Yetersiz Depolama Alanı problemleri ile karşılaşılabilir. Çözümleri için [Karşılaşılan Sorunlar ve Çözümler](https://github.com/barisersoy/B-Eye/wiki/5-%7C-Kar%C5%9F%C4%B1la%C5%9F%C4%B1lan-Sorunlar-ve-%C3%87%C3%B6z%C3%BCmler) sayfasını ziyaret edebilirsiniz.
+**NOT!!!:** Burada kütüphane yüklemeleri sırasında Swap Size ve Yetersiz Depolama Alanı problemleri ile karşılaşılabilir. Çözümleri için [Karşılaşılan Sorunlar ve Çözümler](https://github.com/barisersoy/B-Eye/wiki/6-%7C-Kar%C5%9F%C4%B1la%C5%9F%C4%B1lan-Sorunlar-ve-%C3%87%C3%B6z%C3%BCmler) sayfasını ziyaret edebilirsiniz.
+
+**NOT2:** OpenCV ve Dlib kütüphanelerinin kurulumu BeagleBone üzerinde uzun(8-10 saat) sürebilmektedir.
 
 
 
