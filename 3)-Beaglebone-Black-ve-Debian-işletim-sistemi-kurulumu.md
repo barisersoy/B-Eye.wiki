@@ -5,3 +5,14 @@ Bu çalışmada donanım olarak BeagleBone Black tercih edilmiştir. Single on b
 ![2022-06-11_12-00](https://user-images.githubusercontent.com/7438538/173181252-71a804c8-3ff3-4a9e-b1a6-efa6a8f4db0c.png)
  
 # Debian İşletim Sistemi Kurulumu
+* Kullanım amacına uygun olan işletim sistemi dosyası [Beagleboard Images](https://beagleboard.org/latest-images) resmi sitesi üzerinden indirilir.
+* Win32 Disk Imager programı indirilerek ya da Linux bilgisayarda terminal üzerinden bootable SD kart oluşturulur.
+
+**NOT1:** Imaj dosyalarında **eMMC** ibaresinin bulunup bulunmadığına dikkat edilmelidir. Bunun anlamı BeagleBone Black işletim sistemini SD kart üzerinden mi boot edecek yoksa üzerinde bulunan birime yükleme yaparak oradan mı boot edilecek. eMMC ifadesi bulunan imaj dosyaları eMMC üzerinden boot edilir. SD kart takıldıktan sonra BOOT tuşuna basılarak sisteme güç verilirse eMMC SD kart yüklemesi gerçekleşecektir. Bu projede SD kart üzerinden boot edildiğinden eMMC ifadesi olmayan imaj tercih edilmiştir.
+
+**NOT2:** Bazı imaj dosyaları amacına uygun olduğundan dolayı grafiksel arayüzler barındırmazlar. Bu işletim sistemleri yalnızca terminal ekranı olarak açılacaktır. Dilenirse sonradan LXQT gibi arayüzler yüklenebilir fakat imaj dosyasını GUI destekli seçmek daha kolay olacaktır.
+
+
+
+![asd](https://user-images.githubusercontent.com/7438538/173181894-28044ebc-1b4f-4be0-834b-288e1f27c587.png)
+
