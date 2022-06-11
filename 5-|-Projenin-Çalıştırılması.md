@@ -2,6 +2,11 @@
 
 **`python3 Run_m.py --prototxt mobilenet_ssd/MobileNetSSD_deploy.prototxt --model mobilenet_ssd/MobileNetSSD_deploy.caffemodel --input videos/example_01.mp4 `**
 
+
+![68747470733a2f2f696d6775722e636f6d2f536146316b6b332e67696622](https://user-images.githubusercontent.com/7438538/173186710-821e8726-e910-4fb1-872e-d42abbb024b0.gif)
+
+
+
 Burada sistemi bir mp4 video dosyası üzerinden nasıl çalıştırılabileceği gösterilmiştir. --prototxt ile mobileNetSSD prototxt dosyası --model ile caffemodel dosyasının adresleri gösterilmiştir. --input ile ise video dosyasının path'i verilmiştir. Eğer url ile bir kamera ile çalışılacaksa bu kısıma gerek kalmamaktadır.
 
 
